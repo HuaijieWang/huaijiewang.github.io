@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huaijie Wang (王怀杰) · Xidian University</title>
+  <meta name="author" content="Huaijie Wang">
+  <meta name="description" content="Huaijie Wang is a Ph.D. student at Xidian University studying continual learning, parameter-efficient fine-tuning and reinforcement learning for vision and language.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Huaijie Wang (王怀杰) · Xidian University">
+  <meta property="og:description" content="Continual learning for vision and language. Papers and code for AQPO, StPR, EKPC and SEARS.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://huaijiewang.github.io/">
+  <meta property="og:image" content="https://huaijiewang.github.io/assets/huaijie-wang.jpg">
+  <link rel="canonical" href="https://huaijiewang.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%231a509a'/%3E%3Ctext x='24' y='36' fill='white' text-anchor='middle' font-family='Georgia,serif' font-size='35'%3EW%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('hw-theme');
+      if (['dark','light'].includes(theme)) document.documentElement.dataset.theme = theme;
+      if (localStorage.getItem('hw-lang') === 'zh-CN') document.documentElement.lang = 'zh-CN';
+    } catch (err) { /* The site also works without local storage. */ }
+  </script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M1 9 12 3 23 9 12 15Z" fill="currentColor" stroke="none"/><path d="M5.5 13v5c4 3 9 3 13 0v-5L12 16.5Z" fill="currentColor" stroke="none"/><path d="M22 9v7"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.59c.58.11.79-.25.79-.56l-.02-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.71.08-.7.08-.7 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.71 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.52-1.48.12-3.08 0 0 .97-.32 3.19 1.18a11.2 11.2 0 0 1 5.8 0c2.21-1.5 3.18-1.18 3.18-1.18.64 1.6.24 2.78.12 3.08.75.81 1.2 1.84 1.2 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.17l-.02 3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 2.5h9L19 8v13.5H5ZM14 3v5h5M8.5 12h7m-7 4h5"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M3 6h7v7l-4 5H3l3-5H3zM14 6h7v7l-4 5h-3l3-5h-3z"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5M7.4 10.5h6.2m-3.1-3.1v6.2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13.2A9 9 0 0 1 10.8 3 9.1 9.1 0 1 0 21 13.2Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
+<a href="#about" class="skip"><span lang="en">Skip to content</span><span lang="zh-CN">跳至正文</span></a>
+<header>
+  <div class="page bar">
+    <a class="monogram" href="#about" aria-label="Huaijie Wang">HW</a>
+    <nav aria-label="Main" id="navigation">
+      <a href="#about"><span lang="en">About</span><span lang="zh-CN">简介</span></a>
+      <a href="#news"><span lang="en">News</span><span lang="zh-CN">动态</span></a>
+      <a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
+      <a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育背景</span></a>
+      <a href="#honors"><span lang="en">Honors</span><span lang="zh-CN">荣誉</span></a>
+    </nav>
+    <div class="tools js">
+      <button id="language" type="button" aria-label="切换至中文"><span lang="en">中文</span><span lang="zh-CN">EN</span></button>
+      <button id="theme" type="button" aria-label="Switch color theme"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button id="menu" type="button" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <section id="about" aria-labelledby="name">
+    <div class="intro">
+      <h1 id="name">Huaijie Wang <span lang="zh-CN" class="cname">王怀杰</span></h1>
+      <p lang="en">I’m a Ph.D. student in the School of Electronic Engineering at <a href="https://en.xidian.edu.cn/">Xidian University</a>, advised by Prof.&nbsp;<a href="https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm">Xinbo Gao</a> and Prof.&nbsp;<a href="https://web.xidian.edu.cn/nnwang/index.html">Nannan Wang</a>.</p>
+      <p lang="zh-CN">我是<a href="https://www.xidian.edu.cn/">西安电子科技大学</a>电子工程学院的直博生，师从<a href="https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm">高新波</a>教授和<a href="https://web.xidian.edu.cn/nnwang/index.html">王楠楠</a>教授。</p>
+    </div>
+    <img class="portrait" src="assets/huaijie-wang.jpg" alt="Huaijie Wang · 王怀杰" width="560" height="700" fetchpriority="high">
+    <div class="bio">
+      <p lang="en">I study <strong>continual learning</strong> for vision and language. My work combines parameter-efficient fine-tuning and reinforcement learning to help models learn new tasks without forgetting earlier ones.</p>
+      <p lang="zh-CN">我的研究方向是<strong>持续学习、大模型微调与强化学习</strong>。我关注如何让视觉与多模态模型在学习新物体、新动作和新指令时，保留解决以往任务的能力。</p>
+      <p lang="en">AAAI, ICLR and IJCV have each accepted one of my <a href="#publications">first-author papers</a>. I’ve co-authored five other papers, three at CCF A conferences (ICML × 2, AAAI) and two in JCR Q1 journals (IEEE TIP, IEEE TCSVT).</p>
+      <p lang="zh-CN">我以<a href="#publications">第一作者</a>在 AAAI、ICLR 和 IJCV 各发表或获录用论文 1 篇。另有 5 篇合作论文，其中 CCF A 类会议 3 篇（ICML 2 篇、AAAI 1 篇），JCR 一区 SCI 期刊 2 篇（IEEE TIP、IEEE TCSVT 各 1 篇）。</p>
+      <p class="available"><span lang="en">I’m looking for research internships in <strong>embodied AI</strong>.</span><span lang="zh-CN">我正在寻找<strong>具身智能算法</strong>方向的实习机会。</span></p>
+      <div class="links contacts">
+        <a class="email" href="mailto:huaijie_wang@stu.xidian.edu.cn"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>huaijie_wang@stu.xidian.edu.cn</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=EedZiLsAAAAJ"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Google Scholar</a>
+        <a href="https://github.com/HuaijieWang"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+      </div>
+    </div>
+  </section>
+  <section id="news" class="block">
+    <h2><span lang="en">News</span><span lang="zh-CN">近期动态</span></h2>
+    <ul class="updates">
+      <li><time datetime="2026-12">2026.12</time><div><span lang="en"><a href="#aqpo">AQPO</a> was accepted to <strong>AAAI 2027</strong>.</span><span lang="zh-CN"><a href="#aqpo">AQPO</a> 被 <strong>AAAI 2027</strong> 录用。</span></div></li>
+      <li><time datetime="2026-11">2026.11</time><div><span lang="en">We released <a href="#sears">SEARS</a> for multimodal continual instruction tuning.</span><span lang="zh-CN">我们发布了多模态持续指令微调方法 <a href="#sears">SEARS</a>。</span></div></li>
+      <li><time datetime="2026-10">2026.10</time><div><span lang="en">I received the <strong>National Scholarship for Doctoral Students</strong>.</span><span lang="zh-CN">获评<strong>博士研究生国家奖学金</strong>。</span></div></li>
+    </ul>
+  </section>
+  <section id="publications" class="block">
+    <div class="section-heading">
+      <h2><span lang="en">First-Author Papers</span><span lang="zh-CN">第一作者论文</span></h2>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=EedZiLsAAAAJ"><span lang="en">All publications</span><span lang="zh-CN">全部论文</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="paper-list">
+      <article class="paper" id="aqpo" aria-labelledby="aqpo-title">
+        <a class="figure" href="assets/aqpo.webp" data-zoom="AQPO" aria-label="Enlarge AQPO figure">
+          <img src="assets/aqpo.webp" width="1552" height="928" loading="lazy" alt="AQPO samples query subsets, compares matched detections and updates query probabilities using relative advantages.">
+          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue-row"><span class="venue">AAAI 2027</span><span class="project">AQPO</span></div>
+          <h3 id="aqpo-title" lang="en"><a href="https://arxiv.org/abs/2612.27992">Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection</a></h3>
+          <p class="authors" lang="en"><strong>Huaijie Wang</strong>, De Cheng, Lingfeng He, Zhipeng Xu, Jie Li, Nannan Wang, Xinbo Gao</p>
+          <p class="summary"><span lang="en">We sample several sets of object queries and use their relative detection quality to teach GroundingDINO which queries to select as it learns new tasks.</span><span lang="zh-CN">我们采样多组目标查询，根据各组检测效果的相对好坏更新 GroundingDINO 的查询选择策略，缓解学习新任务时的遗忘。</span></p>
+          <div class="links resources">
+            <a href="https://arxiv.org/abs/2612.27992"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
+            <a href="https://github.com/HuaijieWang/AQPO"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+            <a href="https://github.com/HuaijieWang/AQPO/blob/main/Appendix.pdf"><span lang="en">Appendix</span><span lang="zh-CN">附录</span></a>
+            <button type="button" class="cite js" data-cite="aqpo" aria-label="AQPO BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</button>
+          </div>
+          <template id="aqpo-bib">@inproceedings{wang2027aqpo,
+  title = {Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection},
+  author = {Wang, Huaijie and Cheng, De and He, Lingfeng and Xu, Zhipeng and Li, Jie and Wang, Nannan and Gao, Xinbo},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2027},
+  url = {https://arxiv.org/abs/2612.27992}
+}</template>
+        </div>
+      </article>
+      <article class="paper" id="stpr" aria-labelledby="stpr-title">
+        <a class="figure" href="assets/stpr.webp" data-zoom="StPR" aria-label="Enlarge StPR figure">
+          <img src="assets/stpr.webp" width="1224" height="639" loading="lazy" alt="StPR distills shared frame semantics during training and routes temporal experts at inference.">
+          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue-row"><span class="venue">ICLR 2026</span><span class="project">StPR</span></div>
+          <h3 id="stpr-title" lang="en"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/b653f34d576d1790481e3797cb740214-Abstract-Conference.html">StPR: Spatiotemporal Preservation and Routing for Exemplar-Free Video Class-Incremental Learning</a></h3>
+          <p class="authors" lang="en"><strong>Huaijie Wang</strong>, De Cheng, Guozhang Li, Zhipeng Xu, Lingfeng He, Jie Li, Nannan Wang, Xinbo Gao</p>
+          <p class="summary"><span lang="en">StPR preserves visual cues shared across frames and uses motion patterns to route videos to experts, without storing old clips or requiring task IDs.</span><span lang="zh-CN">StPR 通过蒸馏保留视频帧间的共享语义，再根据时序变化选择专家。它无需保存旧视频，推理时也无需任务标识。</span></p>
+          <div class="links resources">
+            <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/b653f34d576d1790481e3797cb740214-Abstract-Conference.html"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
+            <a href="https://github.com/HuaijieWang/StPR"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+            <a href="https://arxiv.org/abs/2505.13997"><span lang="en">arXiv</span><span lang="zh-CN">arXiv</span></a>
+            <button type="button" class="cite js" data-cite="stpr" aria-label="StPR BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</button>
+          </div>
+          <template id="stpr-bib">@inproceedings{wang2026stpr,
+  title = {{StPR}: Spatiotemporal Preservation and Routing for Exemplar-Free Video Class-Incremental Learning},
+  author = {Wang, Huaijie and Cheng, De and Li, Guozhang and Xu, Zhipeng and He, Lingfeng and Li, Jie and Wang, Nannan and Gao, Xinbo},
+  booktitle = {International Conference on Learning Representations},
+  year = {2026},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/b653f34d576d1790481e3797cb740214-Abstract-Conference.html}
+}</template>
+        </div>
+      </article>
+      <article class="paper" id="ekpc" aria-labelledby="ekpc-title">
+        <a class="figure" href="assets/ekpc.webp" data-zoom="EKPC" aria-label="Enlarge EKPC figure">
+          <img src="assets/ekpc.webp" width="1508" height="800" loading="lazy" alt="EKPC combines importance-aware parameter regularization with trainable semantic drift compensation for old class prototypes.">
+          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue-row"><span class="venue">IJCV 2026</span><span class="project">EKPC</span></div>
+          <h3 id="ekpc-title" lang="en"><a href="https://doi.org/10.1007/s11263-026-02820-4">EKPC: Elastic Knowledge Preservation and Compensation for Class-Incremental Learning</a></h3>
+          <p class="authors" lang="en"><strong>Huaijie Wang</strong>, De Cheng, Lingfeng He, Yan Li, Jie Li, Nannan Wang, Xinbo Gao</p>
+          <p class="summary"><span lang="en">EKPC limits changes to important adapter parameters and corrects the drift of old class prototypes as the model learns new categories.</span><span lang="zh-CN">EKPC 根据参数重要性自适应地约束适配器更新，并学习补偿旧类别原型的语义漂移，使分类器在学习新类后仍能识别旧类。</span></p>
+          <div class="links resources">
+            <a href="https://doi.org/10.1007/s11263-026-02820-4"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
+            <a href="https://github.com/HuaijieWang/EKPC"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+            <a href="https://arxiv.org/abs/2506.12351"><span lang="en">arXiv</span><span lang="zh-CN">arXiv</span></a>
+            <button type="button" class="cite js" data-cite="ekpc" aria-label="EKPC BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</button>
+          </div>
+          <template id="ekpc-bib">@article{wang2026ekpc,
+  title = {{EKPC}: Elastic Knowledge Preservation and Compensation for Class-Incremental Learning},
+  author = {Wang, Huaijie and Cheng, De and He, Lingfeng and Li, Yan and Li, Jie and Wang, Nannan and Gao, Xinbo},
+  journal = {International Journal of Computer Vision},
+  volume = {134},
+  number = {5},
+  pages = {238},
+  year = {2026},
+  doi = {10.1007/s11263-026-02820-4}
+}</template>
+        </div>
+      </article>
+      <article class="paper" id="sears" aria-labelledby="sears-title">
+        <a class="figure" href="assets/sears.webp" data-zoom="SEARS" aria-label="Enlarge SEARS figure">
+          <img src="assets/sears.webp" width="1592" height="672" loading="lazy" alt="SEARS allocates experts using instruction prototypes and merges LoRA weights through adaptive retention synthesis.">
+          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue-row"><span class="venue preprint">arXiv 2026</span><span class="project">SEARS</span></div>
+          <h3 id="sears-title" lang="en"><a href="https://arxiv.org/abs/2611.36074">SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning</a></h3>
+          <p class="authors" lang="en"><strong>Huaijie Wang</strong>, De Cheng, Jie Li, Nannan Wang, Xinbo Gao</p>
+          <p class="summary"><span lang="en">SEARS uses instruction similarity to decide when to reuse an expert. It then merges old and new LoRA weights to preserve how the model follows earlier instructions.</span><span lang="zh-CN">SEARS 根据指令语义相似度决定复用已有专家还是新建专家。复用时，它自适应地融合新旧 LoRA 权重，保留模型遵循历史指令的能力。</span></p>
+          <div class="links resources">
+            <a href="https://arxiv.org/abs/2611.36074"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
+            <a href="https://github.com/HuaijieWang/SEARS"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+            <a href="https://arxiv.org/pdf/2611.36074"><span lang="en">PDF</span><span lang="zh-CN">PDF</span></a>
+            <button type="button" class="cite js" data-cite="sears" aria-label="SEARS BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</button>
+          </div>
+          <template id="sears-bib">@article{wang2026sears,
+  title = {{SEARS}: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning},
+  author = {Wang, Huaijie and Cheng, De and Li, Jie and Wang, Nannan and Gao, Xinbo},
+  journal = {arXiv preprint arXiv:2611.36074},
+  year = {2026},
+  url = {https://arxiv.org/abs/2611.36074}
+}</template>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="education" class="block">
+    <h2><span lang="en">Education</span><span lang="zh-CN">教育背景</span></h2>
+    <ul class="cv">
+      <li><div class="date"><span lang="en">2024 – Present</span><span lang="zh-CN">2024 至今</span></div><div><span lang="en"><strong>Ph.D. student</strong>, School of Electronic Engineering, Xidian University</span><span lang="zh-CN"><strong>西安电子科技大学</strong>，电子工程学院，博士研究生（直博）</span><span class="note"><span lang="en">Expected graduation in 2029</span><span lang="zh-CN">预计 2029 年毕业</span></span></div></li>
+      <li><div class="date">2020 – 2024</div><div><span lang="en"><strong>Bachelor’s degree</strong>, School of Electronic Engineering, Xidian University</span><span lang="zh-CN"><strong>西安电子科技大学</strong>，电子工程学院，学士</span></div></li>
+    </ul>
+  </section>
+  <section id="honors" class="block">
+    <h2><span lang="en">Honors &amp; Awards</span><span lang="zh-CN">荣誉与奖励</span></h2>
+    <ul class="cv">
+      <li><div class="date">2026</div><div><span lang="en"><strong>National Scholarship for Doctoral Students</strong></span><span lang="zh-CN"><strong>博士研究生国家奖学金</strong></span></div></li>
+      <li><div class="date">2024</div><div><span lang="en">Special Graduate Entrance Scholarship, Xidian University</span><span lang="zh-CN">西安电子科技大学研究生入学特等奖学金</span></div></li>
+      <li><div class="date"><span lang="en">Undergraduate</span><span lang="zh-CN">本科期间</span></div><div><span lang="en">First-Class Scholarship, Xidian University (twice)</span><span lang="zh-CN">西安电子科技大学一等奖学金（两次）</span></div></li>
+    </ul>
+  </section>
+</main>
+<footer class="page">
+  <span>© 2026 Huaijie Wang</span>
+  <a href="#about"><span lang="en">Back to top</span><span lang="zh-CN">回到顶部</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+</footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="dialog-head">
+    <strong id="viewer-title"></strong>
+    <button class="close" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="image-view" hidden><img id="big" alt=""></div>
+  <div class="citation-view" hidden>
+    <pre id="citation" tabindex="0"></pre>
+    <div class="actions">
+      <button type="button" id="copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span lang="en">Copy BibTeX</span><span lang="zh-CN">复制 BibTeX</span></button>
+      <span id="feedback" role="status"></span>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
