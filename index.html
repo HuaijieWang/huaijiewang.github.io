@@ -8,7 +8,7 @@
   <meta name="description" content="Huaijie Wang is a Ph.D. student at Xidian University studying continual learning, parameter-efficient fine-tuning and reinforcement learning for vision and language.">
   <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="Huaijie Wang (王怀杰) · Xidian University">
-  <meta property="og:description" content="Continual learning for vision and language. Papers and code for AQPO, StPR, EKPC and SEARS.">
+  <meta property="og:description" content="Continual learning for vision and language. Papers and code for SEARS, AQPO, StPR and EKPC.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://huaijiewang.github.io/">
   <meta property="og:image" content="https://huaijiewang.github.io/assets/huaijie-wang.jpg">
@@ -94,6 +94,31 @@
       <a href="https://scholar.google.com/citations?hl=en&amp;user=EedZiLsAAAAJ"><span lang="en">All publications</span><span lang="zh-CN">全部论文</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="paper-list">
+      <article class="paper" id="sears" aria-labelledby="sears-title">
+        <a class="figure" href="assets/sears.webp" data-zoom="SEARS" aria-label="Enlarge SEARS figure">
+          <img src="assets/sears.webp" width="1592" height="672" loading="lazy" alt="SEARS allocates experts using instruction prototypes and merges LoRA weights through adaptive retention synthesis.">
+          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+        <div class="paper-text">
+          <div class="venue-row"><span class="venue preprint">arXiv 2026</span><span class="project">SEARS</span></div>
+          <h3 id="sears-title" lang="en"><a href="https://arxiv.org/abs/2611.36074">SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning</a></h3>
+          <p class="authors" lang="en"><strong>Huaijie Wang</strong>, De Cheng, Jie Li, Nannan Wang, Xinbo Gao</p>
+          <p class="summary"><span lang="en">SEARS uses instruction similarity to decide when to reuse an expert. It then merges old and new LoRA weights to preserve how the model follows earlier instructions.</span><span lang="zh-CN">SEARS 根据指令语义相似度决定复用已有专家还是新建专家。复用时，它自适应地融合新旧 LoRA 权重，保留模型遵循历史指令的能力。</span></p>
+          <div class="links resources">
+            <a href="https://arxiv.org/abs/2611.36074"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
+            <a href="https://github.com/HuaijieWang/SEARS"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
+            <a href="https://arxiv.org/pdf/2611.36074"><span lang="en">PDF</span><span lang="zh-CN">PDF</span></a>
+            <button type="button" class="cite js" data-cite="sears" aria-label="SEARS BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</button>
+          </div>
+          <template id="sears-bib">@article{wang2026sears,
+  title = {{SEARS}: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning},
+  author = {Wang, Huaijie and Cheng, De and Li, Jie and Wang, Nannan and Gao, Xinbo},
+  journal = {arXiv preprint arXiv:2611.36074},
+  year = {2026},
+  url = {https://arxiv.org/abs/2611.36074}
+}</template>
+        </div>
+      </article>
       <article class="paper" id="aqpo" aria-labelledby="aqpo-title">
         <a class="figure" href="assets/aqpo.webp" data-zoom="AQPO" aria-label="Enlarge AQPO figure">
           <img src="assets/aqpo.webp" width="1552" height="928" loading="lazy" alt="AQPO samples query subsets, compares matched detections and updates query probabilities using relative advantages.">
@@ -169,31 +194,6 @@
   pages = {238},
   year = {2026},
   doi = {10.1007/s11263-026-02820-4}
-}</template>
-        </div>
-      </article>
-      <article class="paper" id="sears" aria-labelledby="sears-title">
-        <a class="figure" href="assets/sears.webp" data-zoom="SEARS" aria-label="Enlarge SEARS figure">
-          <img src="assets/sears.webp" width="1592" height="672" loading="lazy" alt="SEARS allocates experts using instruction prototypes and merges LoRA weights through adaptive retention synthesis.">
-          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-        </a>
-        <div class="paper-text">
-          <div class="venue-row"><span class="venue preprint">arXiv 2026</span><span class="project">SEARS</span></div>
-          <h3 id="sears-title" lang="en"><a href="https://arxiv.org/abs/2611.36074">SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning</a></h3>
-          <p class="authors" lang="en"><strong>Huaijie Wang</strong>, De Cheng, Jie Li, Nannan Wang, Xinbo Gao</p>
-          <p class="summary"><span lang="en">SEARS uses instruction similarity to decide when to reuse an expert. It then merges old and new LoRA weights to preserve how the model follows earlier instructions.</span><span lang="zh-CN">SEARS 根据指令语义相似度决定复用已有专家还是新建专家。复用时，它自适应地融合新旧 LoRA 权重，保留模型遵循历史指令的能力。</span></p>
-          <div class="links resources">
-            <a href="https://arxiv.org/abs/2611.36074"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-            <a href="https://github.com/HuaijieWang/SEARS"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-            <a href="https://arxiv.org/pdf/2611.36074"><span lang="en">PDF</span><span lang="zh-CN">PDF</span></a>
-            <button type="button" class="cite js" data-cite="sears" aria-label="SEARS BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</button>
-          </div>
-          <template id="sears-bib">@article{wang2026sears,
-  title = {{SEARS}: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning},
-  author = {Wang, Huaijie and Cheng, De and Li, Jie and Wang, Nannan and Gao, Xinbo},
-  journal = {arXiv preprint arXiv:2611.36074},
-  year = {2026},
-  url = {https://arxiv.org/abs/2611.36074}
 }</template>
         </div>
       </article>
